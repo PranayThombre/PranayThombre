@@ -1,131 +1,194 @@
-# 👋 Hi, I'm Pranay Thombre
+\<!-- PROFILE BANNER -->
 
-### ☁️ Aspiring Cloud & DevOps Engineer
+\<div align="center">
 
-Passionate about **Cloud Computing, DevOps, Infrastructure Automation, and CI/CD**. I enjoy building practical projects, automating deployments, managing cloud infrastructure, and exploring modern DevOps technologies.
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Pranay%20Thombre&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Pranay%20Thombre\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Cloud%20%26%20DevOps%20Engineer\&descAlignY=58\&animation=fadeIn)" width="100%" />
 
-Currently focused on strengthening my skills in **AWS, Docker, Kubernetes, Terraform, Ansible, Jenkins, and Monitoring** through hands-on projects.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Ansible+%7C+Jenkins;Automating+Infrastructure+%26+Deployments](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Ansible+%7C+Jenkins;Automating+Infrastructure+%26+Deployments)" alt="Typing SVG" />
 
-🎯 Looking for opportunities as a **Cloud Engineer / DevOps Engineer Intern or Junior Engineer**.
+\<br/>
+
+\<a href="[https://github.com/PranayThombre](https://github.com/PranayThombre)">
+\<img src="[https://img.shields.io/badge/GitHub-PranayThombre-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-PranayThombre-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/pranaythombre/](https://www.linkedin.com/in/pranaythombre/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\</a>
+
+\<img src="[https://komarev.com/ghpvc/?username=PranayThombre&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=PranayThombre\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" />
+
+\</div>
 
 ---
 
-## 🛠️ Technical Skills
+## \<img src="[https://img.shields.io/badge/-ABOUT%20ME-203A43?style=for-the-badge](https://img.shields.io/badge/-ABOUT%20ME-203A43?style=for-the-badge)" />
 
-### ☁️ Cloud Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=aws" height="45" />
-</p>
+👋 Hello! I'm **Pranay Thombre**, an aspiring **Cloud & DevOps Engineer** passionate about cloud technologies, infrastructure automation, containerization, and CI/CD.
+
+I enjoy building hands-on projects, automating deployment workflows, managing cloud infrastructure, and solving technical challenges.
+
+- ☁️ Exploring AWS cloud infrastructure and services.
+- 🐳 Building and managing containerized applications.
+- ⚙️ Automating infrastructure using Terraform and Ansible.
+- 🔄 Working with CI/CD pipelines and DevSecOps practices.
+- 📊 Exploring monitoring and observability solutions.
+
+🎯 **Career Goal:** Cloud Engineer / DevOps Engineer Intern or Junior Engineer.
+
+---
+
+## \<img src="[https://img.shields.io/badge/-TECH%20STACK-203A43?style=for-the-badge](https://img.shields.io/badge/-TECH%20STACK-203A43?style=for-the-badge)" />
+
+\<div align="center">
+
+### ☁️ Cloud Platform
+
+\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" />
 
 ### 🐳 Containerization & Orchestration
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="45" />
-</p>
 
-### ⚙️ Infrastructure as Code & Configuration Management
-<p>
-  <img src="https://skillicons.dev/icons?i=terraform,ansible" height="45" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=docker,kubernetes](https://skillicons.dev/icons?i=docker,kubernetes)" />
+
+### ⚙️ Infrastructure as Code
+
+\<img src="[https://skillicons.dev/icons?i=terraform,ansible](https://skillicons.dev/icons?i=terraform,ansible)" />
 
 ### 🔄 CI/CD & Version Control
-<p>
-  <img src="https://skillicons.dev/icons?i=jenkins,github,git" height="45" />
-</p>
+
+\<img src="[https://skillicons.dev/icons?i=jenkins,git,github](https://skillicons.dev/icons?i=jenkins,git,github)" />
 
 ### 📊 Monitoring & Observability
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana" height="45" />
-</p>
+
+\<img src="[https://skillicons.dev/icons?i=prometheus,grafana](https://skillicons.dev/icons?i=prometheus,grafana)" />
 
 ### 🐧 Programming & Operating Systems
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,python" height="45" />
-</p>
+
+\<img src="[https://skillicons.dev/icons?i=linux,bash,python](https://skillicons.dev/icons?i=linux,bash,python)" />
+
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+## \<img src="[https://img.shields.io/badge/-FEATURED%20PROJECTS-203A43?style=for-the-badge](https://img.shields.io/badge/-FEATURED%20PROJECTS-203A43?style=for-the-badge)" />
 
-### 1️⃣ End-to-End DevOps Automation and Deployment of a Three-Tier Application on AWS EKS
+\<div align="center">
 
-**Tech Stack:** AWS | EKS | Docker | Kubernetes | CI/CD
+### 🚀 My Cloud & DevOps Projects
 
-- Worked on deploying a three-tier application using AWS and Kubernetes.
-- Containerized application components using Docker.
-- Practiced Kubernetes deployments, services, and application orchestration.
-- Explored cloud-based deployment and troubleshooting.
+\</div>
 
-🔗 [View Project Repository](https://github.com/PranayThombre/three_tier_application)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### ☸️ 01. Three-Tier Application on AWS EKS
+
+\<img src="[https://img.shields.io/badge/AWS-EKS-FF9900?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-EKS-FF9900?style=flat-square\&logo=amazonaws\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square\&logo=kubernetes\&logoColor=white)"/>
+
+- Three-tier application deployment.
+- Docker containerization.
+- Kubernetes deployment and services.
+- AWS-based application orchestration.
+
+[**📂 View Repository →**](https://github.com/PranayThombre/three_tier_application)
+
+\</td>
+\<td width="50%" valign="top">
+
+### ☁️ 02. AWS Serverless Student Management
+
+\<img src="[https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white](https://img.shields.io/badge/Lambda-FF9900?style=flat-square\&logo=awslambda\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square\&logo=amazondynamodb\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white](https://img.shields.io/badge/S3-569A31?style=flat-square\&logo=amazons3\&logoColor=white)"/>
+
+- Serverless application architecture.
+- API Gateway and Lambda integration.
+- DynamoDB data management.
+- S3 frontend hosting and IAM permissions.
+
+[**📂 View Repository →**](https://github.com/PranayThombre/aws-serverless-student-management-system)
+
+\</td> \</tr>
+
+\<tr> \<td width="50%" valign="top">
+
+### ⚙️ 03. Production Infrastructure Automation
+
+\<img src="[https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-844FBA?style=flat-square\&logo=terraform\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white](https://img.shields.io/badge/Ansible-EE0000?style=flat-square\&logo=ansible\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-FF9900?style=flat-square\&logo=amazonaws\&logoColor=white)"/>
+
+- Infrastructure provisioning with Terraform.
+- Configuration management using Ansible.
+- Infrastructure automation.
+- Multi-tier deployment concepts.
+
+[**📂 View Repository →**](https://github.com/PranayThombre/multistage_terra_ansible)
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🔐 04. DevSecOps Implementation Using Jenkins
+
+\<img src="[https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=flat-square\&logo=jenkins\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/DevSecOps-203A43?style=flat-square](https://img.shields.io/badge/DevSecOps-203A43?style=flat-square)"/>
+
+- Jenkins-based CI/CD workflow.
+- Automated build and deployment concepts.
+- Security integration in CI/CD.
+- DevSecOps implementation practices.
+
+[**📂 View Repository →**](https://github.com/PranayThombre/devsecops_using_jenkins)
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-### 2️⃣ AWS Serverless Student Management System
+## \<img src="[https://img.shields.io/badge/-CURRENTLY%20LEARNING-203A43?style=for-the-badge](https://img.shields.io/badge/-CURRENTLY%20LEARNING-203A43?style=for-the-badge)" />
 
-**Tech Stack:** AWS Lambda | API Gateway | DynamoDB | S3 | IAM
+\<div align="center">
 
-- Developed a serverless student management application using AWS.
-- Integrated API Gateway with AWS Lambda functions.
-- Used DynamoDB for data storage and retrieval.
-- Hosted the frontend using Amazon S3.
-- Configured IAM permissions and API integration.
+| Area          | Focus                                      |
+| :------------ | :----------------------------------------- |
+| ☸️ Kubernetes | Advanced orchestration and troubleshooting |
+| ☁️ AWS        | Cloud architecture and infrastructure      |
+| ⚙️ Terraform  | Modules and remote state management        |
+| 🔄 DevOps     | CI/CD and DevSecOps workflows              |
+| 📊 Monitoring | Metrics, dashboards and observability      |
 
-🔗 [View Project Repository](https://github.com/PranayThombre/aws-serverless-student-management-system)
-
----
-
-### 3️⃣ Production Infrastructure Automation Using Terraform & Ansible
-
-**Tech Stack:** AWS | Terraform | Ansible | Linux | IaC
-
-- Automated cloud infrastructure provisioning using Terraform.
-- Used Ansible for configuration management and automation.
-- Practiced infrastructure organization and reusable configurations.
-- Explored automated multi-tier infrastructure deployment.
-
-🔗 [View Project Repository](https://github.com/PranayThombre/multistage_terra_ansible)
+\</div>
 
 ---
 
-### 4️⃣ DevSecOps Implementation Using Jenkins
+## \<img src="[https://img.shields.io/badge/-GITHUB%20STATISTICS-203A43?style=for-the-badge](https://img.shields.io/badge/-GITHUB%20STATISTICS-203A43?style=for-the-badge)" />
 
-**Tech Stack:** Jenkins | Docker | CI/CD | DevSecOps
+\<div align="center">
 
-- Worked on implementing a DevSecOps-oriented CI/CD workflow.
-- Explored automated build and deployment processes.
-- Practiced integrating security concepts into CI/CD pipelines.
-- Learned the importance of security throughout the software delivery lifecycle.
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=PranayThombre&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF](https://github-readme-stats.vercel.app/api?username=PranayThombre\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=00D9FF)" />
 
-🔗 [View Project Repository](https://github.com/PranayThombre/devsecops_using_jenkins)
+\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=PranayThombre&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF9900&currStreakLabel=00D9FF](https://github-readme-streak-stats.herokuapp.com/?user=PranayThombre\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=FF9900\&currStreakLabel=00D9FF)" />
 
----
+\<br/>
 
-## 📚 Currently Learning
+\<img width="70%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PranayThombre&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF](https://github-readme-stats.vercel.app/api/top-langs/?username=PranayThombre\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF)" />
 
-- Advanced Kubernetes and container orchestration.
-- AWS Cloud Architecture and Infrastructure Management.
-- Terraform Modules and Remote State Management.
-- CI/CD Pipeline Automation and DevSecOps.
-- Monitoring, Logging and Observability.
+\</div>
 
 ---
 
-## 🤝 Connect With Me
+## \<img src="[https://img.shields.io/badge/-LET](https://img.shields.io/badge/-LET)'S%20CONNECT-203A43?style=for-the-badge" />
 
-<p>
-  <a href="https://github.com/PranayThombre">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/pranaythombre/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+\<div align="center">
+
+\<a href="[https://github.com/PranayThombre](https://github.com/PranayThombre)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/pranaythombre/](https://www.linkedin.com/in/pranaythombre/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
 📍 Pune, Maharashtra, India
 
----
+**Open to Cloud & DevOps Internship and Junior Engineer Opportunities.**
 
-### 💡 Build | Automate | Deploy | Monitor
+### 💻 Build • Automate • Deploy • Monitor
 
-*Learning continuously, building real-world projects, and growing as a Cloud & DevOps Engineer.*
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=110\&section=footer)" width="100%" />
 
-⭐ Feel free to explore my repositories and connect with me!
+\</div>
