@@ -186,19 +186,21 @@ I enjoy building hands-on projects, automating deployment workflows, managing cl
 
 ---
 
+
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PranayThombre&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00D9FF&amp;icon_color=00D9FF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PranayThombre&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00D9FF&amp;icon_color=00D9FF" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=PranayThombre&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=FF9900&amp;currStreakLabel=00D9FF" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=PranayThombre&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=FF9900&amp;currStreakLabel=00D9FF" />
 
-<br/>
+  <br/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranayThombre&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00D9FF" />
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranayThombre&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00D9FF" />
 
 </div>
+
 
 ---
 
