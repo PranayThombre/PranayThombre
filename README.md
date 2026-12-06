@@ -1,9 +1,16 @@
 <div align="center">
 
 
-![Pranay Thombre](https://capsule-render.vercel.app/api?type=waving%26color=0:0F2027,50:203A43,100:2C5364%26height=200%26section=header%26text=Pranay%20Thombre%26fontSize=48%26fontColor=ffffff%26fontAlignY=38%26desc=Cloud%20%2526%20DevOps%20Engineer%26descAlignY=60)
 
-![Cloud DevOps Engineer](https://readme-typing-svg.demolab.com?font=Fira+Code%26weight=500%26size=20%26duration=3000%26pause=1000%26color=00D9FF%26center=true%26vCenter=true%26width=650%26lines=Aspiring+Cloud+%2526+DevOps+Engineer;AWS+%257C+Docker+%257C+Kubernetes;Terraform+%257C+Ansible+%257C+Jenkins)
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=200&amp;section=header&amp;text=Pranay%20Thombre&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Cloud%20%26%20DevOps%20Engineer&amp;descAlignY=60" width="100%" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Ansible+%7C+Jenkins;Automating+Infrastructure+%26+Deployments" />
+
+</div>
 
 
 <br/><br/>
