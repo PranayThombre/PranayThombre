@@ -11,15 +11,17 @@
 
 <br/><br/>
 
-<a href="https://github.com/PranayThombre">
-<img src="https://img.shields.io/badge/GitHub-PranayThombre-181717?style=for-the-badge&amp;logo=github" />
-</a>
+<p align="center">
+  <a href="https://github.com/PranayThombre">
+    <img src="https://img.shields.io/badge/GitHub-PranayThombre-181717?style=for-the-badge&amp;logo=github" />
+  </a>
 
-<a href="https://www.linkedin.com/in/pranaythombre/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin" />
-</a>
+  <a href="https://www.linkedin.com/in/pranaythombre/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin" />
+  </a>
 
-<img src="https://komarev.com/ghpvc/?username=PranayThombre&amp;label=PROFILE%20VIEWS&amp;color=00D9FF&amp;style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=PranayThombre&amp;label=PROFILE%20VIEWS&amp;color=00D9FF&amp;style=for-the-badge" />
+</p>
 
 </div>
 
