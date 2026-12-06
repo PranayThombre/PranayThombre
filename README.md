@@ -1,10 +1,8 @@
 <div align="center">
 
 
+![Pranay Thombre](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027%2C50:203A43%2C100:2C5364&height=200&section=header&text=Pranay%20Thombre&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cloud%20DevOps%20Engineer&descAlignY=60)
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=200&amp;section=header&amp;text=Pranay%20Thombre&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Cloud%20%26%20DevOps%20Engineer&amp;descAlignY=60" width="100%" />
 
 <br/>
 
