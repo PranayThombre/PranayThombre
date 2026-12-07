@@ -81,10 +81,6 @@ I enjoy building hands-on projects, automating deployment workflows, managing cl
 
 <br/>
 
-**💻 PROGRAMMING &amp; WEB LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,cpp" />
-
 **🎨 FRONTEND DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
@@ -193,7 +189,7 @@ I enjoy building hands-on projects, automating deployment workflows, managing cl
 </table>
 
 <br/>
----
+
 
 ## 🔄 HOW I BUILD &amp; SHIP
 
